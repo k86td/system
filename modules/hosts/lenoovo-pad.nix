@@ -13,6 +13,7 @@
       inputs.self.nixosModules.ai
       inputs.self.nixosModules.claude-code
       inputs.self.nixosModules.appartment-search
+      inputs.self.nixosModules.rhizome
     ];
   };
 }

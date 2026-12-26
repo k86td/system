@@ -32,6 +32,12 @@
     };
     herdr.url = "github:ogulcancelik/herdr";
     appartment-search.url = "github:k86td/appartment-search";
+    rhizome.url = "github:k86td/rhizome";
+    # Only its claude-code recipe is used, see modules/features/claude-code.nix.
+    nixpkgs-claude-code = {
+      url = "github:nixos/nixpkgs/nixos-unstable";
+      flake = false;
+    };
   };
 
   outputs = inputs: inputs.flake-parts.lib.mkFlake { inherit inputs; } (inputs.import-tree ./modules);

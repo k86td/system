@@ -509,6 +509,23 @@
         "type": "github"
       }
     },
+    "nixpkgs-claude-code": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798133650,
+        "narHash": "sha256-2rvXFYkA23euPm2t5DRYd3QPDFRqZ29gRciOCJCUpuU=",
+        "owner": "nixos",
+        "repo": "nixpkgs",
+        "rev": "cdaea047fcab9e534ffff5011e32872ec500665d",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nixos",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "nixpkgs-lib": {
       "locked": {
         "lastModified": 1788057806,
@@ -719,6 +736,21 @@
         "type": "github"
       }
     },
+    "rhizome": {
+      "locked": {
+        "lastModified": 1798272096,
+        "narHash": "sha256-jOs0t2cWRrBSTRxImTveKwD7Gq3t85nywqcNQNyCHZA=",
+        "owner": "k86td",
+        "repo": "rhizome",
+        "rev": "5e6a828ccb058db4be42fe6f3a4f569f87355f54",
+        "type": "github"
+      },
+      "original": {
+        "owner": "k86td",
+        "repo": "rhizome",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "appartment-search": "appartment-search",
@@ -734,7 +766,9 @@
         "nixos-hardware": "nixos-hardware",
         "nixos-images": "nixos-images",
         "nixpkgs": "nixpkgs_10",
+        "nixpkgs-claude-code": "nixpkgs-claude-code",
         "nixpkgs-stable": "nixpkgs-stable",
+        "rhizome": "rhizome",
         "zen-browser": "zen-browser"
       }
     },
