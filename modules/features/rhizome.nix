@@ -14,6 +14,17 @@
       };
     };
 
+    # nixos-rebuild runs as root: read-only deploy key for the private repo.
+    programs.ssh = {
+      extraConfig = ''
+        Match localuser root host github.com
+          IdentityFile /persist/secrets/rhizome-deploy-key
+          IdentitiesOnly yes
+      '';
+      knownHosts."github.com".publicKey =
+        "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl";
+    };
+
     # Claude login and token counts.
     environment.persistence."/persist".directories = [
       {

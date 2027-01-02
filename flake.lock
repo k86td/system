@@ -740,15 +740,15 @@
       "locked": {
         "lastModified": 1798272096,
         "narHash": "sha256-jOs0t2cWRrBSTRxImTveKwD7Gq3t85nywqcNQNyCHZA=",
-        "owner": "k86td",
-        "repo": "rhizome",
+        "ref": "refs/heads/main",
         "rev": "5e6a828ccb058db4be42fe6f3a4f569f87355f54",
-        "type": "github"
+        "revCount": 29,
+        "type": "git",
+        "url": "ssh://git@github.com/k86td/rhizome"
       },
       "original": {
-        "owner": "k86td",
-        "repo": "rhizome",
-        "type": "github"
+        "type": "git",
+        "url": "ssh://git@github.com/k86td/rhizome"
       }
     },
     "root": {
